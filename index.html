@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Capy Bistro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ── Title Screen ─────────────────────────────────── -->
+  <div id="title-screen" class="screen active">
+    <div class="title-deco top-left"></div>
+    <div class="title-deco top-right"></div>
+    <div class="title-inner">
+      <div class="logo-capy">🦫</div>
+      <h1 class="logo-text">Capy Bistro</h1>
+      <p class="logo-sub">Sort the food · Feed the capybaras!</p>
+      <button id="play-btn" class="btn-primary">🍽️ Start Cooking</button>
+      <div class="how-to">
+        <strong>How to play:</strong><br>
+        Click food tiles to move them to the tray.<br>
+        Match <em>3 of the same</em> to serve them!<br>
+        Don't let the tray fill up! 🦫
+      </div>
+    </div>
+    <div class="title-deco bottom-left"></div>
+    <div class="title-deco bottom-right"></div>
+  </div>
+
+  <!-- ── Game Screen ──────────────────────────────────── -->
+  <div id="game-screen" class="screen">
+    <header class="game-header">
+      <button id="home-btn" class="icon-btn" title="Menu">🏠</button>
+      <div class="header-center">
+        <span class="level-badge">Level <span id="level-val">1</span></span>
+        <span class="remaining-badge"><span id="remaining-val">0</span> left</span>
+      </div>
+      <div class="score-badge">⭐ <span id="score-val">0</span></div>
+    </header>
+
+    <div class="game-body">
+      <div id="board-wrap" class="board-wrap">
+        <div id="board" class="board"></div>
+      </div>
+
+      <div class="bottom-panel">
+        <div class="capy-corner">
+          <div class="capy-char">🦫</div>
+          <div id="speech" class="speech-bubble">Let's cook! 🍽️</div>
+        </div>
+        <div class="tray-wrap">
+          <div class="tray-label">Serving Tray</div>
+          <div id="tray" class="tray"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Win Screen ───────────────────────────────────── -->
+  <div id="win-screen" class="screen">
+    <div class="result-card">
+      <div class="result-emoji">🎉🦫🎉</div>
+      <h2>Level Complete!</h2>
+      <p class="result-sub">The capybaras loved every dish!</p>
+      <div class="result-stars">⭐⭐⭐</div>
+      <button id="next-btn" class="btn-primary">Next Level →</button>
+      <button id="menu-win-btn" class="btn-secondary">Menu</button>
+    </div>
+  </div>
+
+  <!-- ── Lose Screen ──────────────────────────────────── -->
+  <div id="lose-screen" class="screen">
+    <div class="result-card">
+      <div class="result-emoji">😔🦫</div>
+      <h2>Tray Full!</h2>
+      <p class="result-sub">The bistro got overwhelmed…</p>
+      <button id="retry-btn" class="btn-primary">Try Again</button>
+      <button id="menu-lose-btn" class="btn-secondary">Menu</button>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
